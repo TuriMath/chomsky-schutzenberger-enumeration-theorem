@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+98af7b13581e2e604a223c70bc5229b530a8e7d675c68ca7194892aac80aa4b0  Theorems/ChomskySchutzenbergerEnumeration/A.lean
+85ead9cf12abfa25d7574a3ec70da3b5e6e419076078a91fd466a2d668ddf88e  Theorems/ChomskySchutzenbergerEnumeration/B.lean
+9b4bc3dd7fed9e09af484d2fd7b5929c088ffc5c5a5152bd94b35362a202de39  Theorems/ChomskySchutzenbergerEnumeration/Equiv.lean
