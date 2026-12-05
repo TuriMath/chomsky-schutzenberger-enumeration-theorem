@@ -1,0 +1,14 @@
+{
+  "slug": "ChomskySchutzenbergerEnumeration",
+  "issue": "TuriMath/chomsky-schutzenberger-enumeration-theorem#1",
+  "tier": 3,
+  "source": "Chomsky–Schützenberger 1963; Wikipedia 'Chomsky–Schützenberger enumeration theorem'; Kuich–Salomaa 1985",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["Algebra.FormallyUnramified.finite_of_free", "IsFractionRing.isAlgebraic_iff", "isAlgebraic_algebraMap_iff", "IsNilpotent.isUnit_one_sub", "Matrix.isUnit_iff_isUnit_det", "ContextFreeGrammar.mem_language_iff", "List.finite_length_eq", "Derivation.leibniz"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Proof route: leftmost derivations re-expressed by first-symbol recursion (Der.lean); counting series with Cauchy-product and rule-sum identities via prefix-freeness (Count.lean); unambiguity gives finiteness for useful nonterminals (Useful.lean); polynomial system over useful nonterminals (System.lean); Jacobian constant term nilpotent because a nullable edge cycle would give infinitely many derivations of one word (Jac.lean); algebraicity via formal unramifiedness of K[S, 1/det] (étale argument, Algebraic.lean, no Gröbner/resultants). Hard part was the trimming argument, not the algebra."
+}
